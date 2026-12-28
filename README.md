@@ -2,6 +2,8 @@
 
 A mobile-first demo website for a fictional Manchester driving instructor, built to show how a simple, professional website can help an independent instructor get more lesson enquiries.
 
+**Live demo:** https://blue-rock-01202f80f.8.azurestaticapps.net/
+
 > **Demo only:** "Pass With Alex" is fictional. Prices, reviews and the phone number are sample content.
 
 ## What the demo includes
